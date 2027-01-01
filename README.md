@@ -8,8 +8,8 @@ for Autodesk Civil 3D.
 
 - 01_AutoLISP – AutoLISP routines
 - 02_CSharp – C# plugins
-- 03_StandaloneTools – Standalone applications
-- 04_Configuration – Configuration files
+- 03_StandaloneTools – Standalone applications (planned, none available yet)
+- 04_Configuration – Configuration files (planned, none available yet)
 - 05_Documentation – Documentation
 - 06_Releases – Compiled releases
 
