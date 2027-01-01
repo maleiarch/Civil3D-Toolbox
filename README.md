@@ -19,3 +19,9 @@ for Autodesk Civil 3D.
 - C#
 - .NET 10
 - WPF
+
+## Documentation
+
+- [Loading the plugins](05_Documentation/LoadingPlugins.md) – requirements and `NETLOAD`
+- [Batch Cleanup](05_Documentation/BatchCleanup.md) – `BATCHCLEAN`, purges and audits a set of drawings
+- [Letters](05_Documentation/Letters.md) – `LETTERS`, places typed letters as text
